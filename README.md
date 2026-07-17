@@ -1,4 +1,4 @@
-# RemoteControlCar
+# RemoteCar
 
 Android 远程遥控车控制客户端，通过 TCP 连接远程服务器，实现视频流播放、音频对讲、遥控操作和 GPS 定位。
 
